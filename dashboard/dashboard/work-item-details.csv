@@ -1,0 +1,143 @@
+issue_key,issue_priority,issue_type,issue_summary
+NDT-1,Medium,Epic,Book Management
+NDT-10,Medium,Story,View Borrowing History
+NDT-100,High,Test Case,verify Update the title only (+)
+NDT-101,High,Test Case,verify Update the author only  (+)
+NDT-102,High,Test Case,verify update the category only  (+)
+NDT-103,High,Test Case,verify update the publish year only  (+)
+NDT-104,High,Test Case,verify update the quantity only  (+)
+NDT-105,High,Test Case,verify Update all five editable fields at once  (+)
+NDT-106,High,Test Case,check that Due date is calculated Correctly (+)
+NDT-107,High,Test Case,Verify successful borrowing of an available book(+)
+NDT-108,Medium,Test Case,Check that Borrow the last available Book (+)
+NDT-109,High,Test Case,Verify that book quantity decreases by 1 after borrowing(+)
+NDT-11,Medium,Story,View Overdue Books
+NDT-110,High,Test Case,check that Borrow again after returning one of 5 active books(+)
+NDT-111,Low,Test Case, Verify that borrow with  invalid calendar date (-)
+NDT-112,Medium,Test Case,verify : Clear an optional field (category)  (+)
+NDT-113,Medium,Test Case,verify Clear an optional field (publish year)  (+)
+NDT-114,Medium,Test Case,check set title to null (-)
+NDT-115,Medium,Test Case,check set the author to null (-)
+NDT-116,Medium,Test Case,check Set the title and author to empty or whitespace strings (-)
+NDT-117,Medium,Test Case,check title exceeds the maximum length (-)
+NDT-118,Medium,Test Case,check Author exceeds the maximum length (-)
+NDT-119,High,Test Case,check set quantity to a negative number (-)
+NDT-120,Medium,Test Case,check Set the quantity to 0 (lower boundary)  (+)
+NDT-121,Medium,Test Case,check Set the quantity to a non-numeric value (-)
+NDT-122,Medium,Test Case,check set the publish year out of range (-)
+NDT-123,Medium,Test Case,check update a book dosen't exist (-)
+NDT-124,High,Test Case,check update the ISBN only (-)
+NDT-125,Medium,Test Case,verify update the ISBN to another book ISBN (-)
+NDT-126,High,Test Case,Validate history of a member with only active borrowings +
+NDT-127,High,Test Case,Validate history of a member with only returned books +
+NDT-128,Medium,Test Case,Validate  history of a member with five active borrowings +
+NDT-129,Medium,Test Case,Verify the Same Overdue Book Is Listed for Two Different Members
+NDT-130,Medium,Test Case,Validate Showing a book borrowed more than once as separate rows 
+NDT-131,Medium,Test Case,Check Borrow date in the future (-)
+NDT-132,High,Test Case, Validate Showing an overdue active book with a past due date -
+NDT-133,Highest,Test Case,+ Verify book is successfully returned
+NDT-134,High,Test Case,Validate Showing a late-returned book with status Late Return +
+NDT-135,Medium,Test Case,Validate Showing a book returned on time with status Returned +
+NDT-136,Medium,Test Case,Verify That Returning One of Two Overdue Books Removes Only That Book from the View (+)
+NDT-137,High,Test Case,Validate Showing a new borrowing in the history immediately +
+NDT-138,Medium,Test Case,Validate Boundary last existing Member ID and the next ID +
+NDT-139,Medium,Test Case,Validate a Member ID that does not exist -
+NDT-140,High,Test Case,Validate a member with no borrowing history +
+NDT-141,Medium,Test Case,Validate  that retrieving the history does not change any data +
+NDT-142,High,Test Case,Validate an empty history no valid data +
+NDT-144,Medium,Bug,"Borrowing history view does not show ""Late Return"" status for a book returned after its due date"
+NDT-145,Medium,Bug,Borrowing history view does not show a book borrowed twice as two separate rows
+NDT-146,High,Bug,Borrowing history view does not list returned books for a member with no active borrowings
+NDT-147,High,Bug,Members table accepts emails with invalid format
+NDT-148,Medium,Bug,Phone field accepts letters and special characters
+NDT-149,High,Bug,Mandatory field Full Name accepts empty and whitespace-only values
+NDT-150,High,Bug,Mandatory field Email accepts empty and whitespace-only values
+NDT-151,Low,Bug,Optional field Phone stores empty or whitespace-only text instead of NULL
+NDT-152,High,Bug,Title can be set to NULL on update
+NDT-153,High,Bug,Non-numeric text is accepted for quantity on update
+NDT-17,High,Test Case,check Borrowing  a book with quantity = 0 (-)
+NDT-18,High,Test Case,+ Verify return date is stored correctly
+NDT-19,Medium,Test Case,Validate librarian see history correctly  +
+NDT-2,Medium,Epic,Member Management
+NDT-20,Medium,Test Case,+ Verify book quantity increases by 1
+NDT-21,High,Test Case,+ Verify overdue book is marked as overdue
+NDT-22,Medium,Test Case,+ Verify book returned before due date is not overdue
+NDT-23,High,Test Case,- Verify book cannot be returned twice
+NDT-24,High,Test Case,- Verify invalid borrowing record cannot be returned
+NDT-25,High,Test Case,Verify that overdue books are displayed
+NDT-26,High,Test Case,Verify that books with future due dates are not displayed
+NDT-27,High,Test Case,Verify that sample overdue records show the correct days overdue
+NDT-28,High,Test Case,Verify that books due today are not listed as overdue
+NDT-29,High,Test Case,Verify that books returned after their due date are not listed as overdue
+NDT-3,Medium,Epic,Borrowing & Returning
+NDT-30,Medium,Test Case,Verify that the overdue book's view returns an empty result when no books are overdue
+NDT-31,Medium,Test Case,Verify that the overdue books list displays the member details needed for contact
+NDT-33,High,Test Case,Check that Borrow with a non-existent member (-)
+NDT-34,Medium,Test Case,Check that Borrow with NULL member_id (-)
+NDT-35,Medium,Test Case,Check that borrow  with NULL book_id (-)
+NDT-36,Medium,Test Case,Check that Borrow with invalid data types (-)
+NDT-37,Medium,Test Case,"Verify that records with a status other than ""Borrowed"" are not listed as overdue"
+NDT-38,Medium,Bug,vw_overdue_books lists records whose status is not “Borrowed”
+NDT-39,Medium,Test Case,Verify that borrow with ZERO Book_ID & Member_ID (-)
+NDT-4,Medium,Epic,Reporting
+NDT-40,Medium,Test Case, Check borrowing with negative Book_ID & Member_ID(-)
+NDT-41,High,Test Case,Check that Failed borrow does not change book quantity (+)
+NDT-42,High,Test Case,Check that Fifth borrow for a member with 4 active books (+)
+NDT-43,High,Test Case,Check that Sixth borrow for a member with 5 active books(-)
+NDT-44,Medium,Test Case,verify add new book  (+)
+NDT-46,Medium,Test Case,check Add a book with only the mandatory fields  (+)
+NDT-47,Medium,Test Case,verify Add a book without a title (-)
+NDT-48,High,Test Case,Check that manually supplied due_date is ignored(-)
+NDT-49,Medium,Test Case,Verify Member Registration with Valid Data
+NDT-5,Medium,Story,Add Book
+NDT-50,High,Test Case,verify add a book without an author (-)
+NDT-51,High,Test Case,verify Add a book without an ISBN (-)
+NDT-52,Medium,Test Case,verify Add a book with explicit  NULL in mandatory fields (-)
+NDT-53,Medium,Test Case,verify Add a book with empty-string mandatory fields (-)
+NDT-54,Medium,Test Case,verify Add a book with whitespace-only mandatory fields (-)
+NDT-55,Medium,Test Case,Verify Member Registration Without Phone Number
+NDT-56,Medium,Test Case,Verify Default Membership Date
+NDT-57,Medium,Test Case,Verify Auto Increment of Member ID
+NDT-58,Medium,Test Case,verify Add a book with a duplicate ISBN (-)
+NDT-59,Medium,Test Case,Verify Arabic Characters in Full Name
+NDT-6,Medium,Story,Edit Book Information
+NDT-60,Medium,Test Case,Verify Duplicate Phone Numbers Are Allowed
+NDT-61,Medium,Test Case,verify Add a book with the same title and author but a different ISBN  (+)
+NDT-62,High,Test Case,Verify manually supplied status is ignored (-)
+NDT-63,Medium,Test Case,Add a book with a negative quantity (-)
+NDT-64,Medium,Test Case,verify Add a book with quantity = 0  (+)
+NDT-65,Medium,Test Case,verify Add a book with quantity = 1 (just above the boundary)  (+)
+NDT-66,High,Test Case,Verify Full Name Does Not Accept NULL
+NDT-67,Medium,Test Case,verify Add a book with a non-numeric quantity (-)
+NDT-68,High,Test Case,Verify Full Name Does Not Accept Empty Value
+NDT-69,Medium,Test Case,Check same member borrows the same book twice while the first is active (-)
+NDT-7,Medium,Story,Register New Member
+NDT-70,High,Test Case,Verify Full Name Does Not Accept Spaces Only
+NDT-71,High,Test Case,Verify Email Does Not Accept NULL
+NDT-72,Medium,Test Case,verify add a book whose title exceeds the maximum length (-)
+NDT-73,High,Test Case,Verify Email Does Not Accept Empty or Spaces Only
+NDT-74,High,Test Case,Verify Duplicate Email Is Rejected
+NDT-75,High,Test Case,Verify Duplicate Email with Different Letter Case Is Rejected
+NDT-77,High,Test Case,Verify Email Requires @ Symbol
+NDT-78,High,Test Case,Verify Email Requires Local Part
+NDT-79,High,Test Case,Verify Email Requires Domain
+NDT-8,Medium,Story,Borrow a Book
+NDT-80,High,Test Case,Verify Email Does Not Accept Multiple @ Symbols
+NDT-81,High,Test Case,Verify Email Does Not Accept Spaces
+NDT-82,High,Test Case,Verify Email Requires Valid Domain Extension
+NDT-83,High,Test Case,Verify Phone Does Not Accept Alphabetic Characters 
+NDT-84,High,Test Case,Verify Phone Does Not Accept Empty or Spaces Only
+NDT-85,High,Test Case,Verify Phone Does Not Accept Special Characters
+NDT-87,High,Test Case,Verify Minimum Full Name Length
+NDT-88,High,Test Case,Verify Maximum Full Name Length
+NDT-89,High,Test Case,Verify Full Name Does Not Exceed 100 Characters
+NDT-90,High,Test Case,Verify Minimum Phone Number Length
+NDT-91,High,Test Case,Verify Minimum Valid Phone Number Length
+NDT-92,High,Test Case,Verify Maximum Phone Number Length
+NDT-93,High,Test Case,Verify Phone Does Not Exceed 15 Characters
+NDT-94,Medium,Test Case,Verify Maximum Email Length
+NDT-95,High,Test Case,Verify Email Does Not Exceed 100 Characters
+NDT-96,Medium,Bug, System accept same member borrows the same book twice while the first is active
+NDT-97,Medium,Bug,system accepts Borrow date in the future
+NDT-98,High,Bug,Unique ISBN can be bypassed with formatting differences
+NDT-99,Low,Bug,database accepted future publish year that not coming yet 
